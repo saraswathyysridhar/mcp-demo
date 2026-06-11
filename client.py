@@ -21,4 +21,11 @@ async def main():
             {}
         )
         print(result3.data)
+
+        result4 = await client.call_tool(
+            "get_weather",
+            {}
+        )
+        print(result4.data)
+
 asyncio.run(main())
